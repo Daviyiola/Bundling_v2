@@ -1,0 +1,8 @@
+﻿,Milling,FDR,HIR,CIR,CAM,Spot,Profile Mill
+Milling,10,8,3,8,7,7,8
+FDR,8,10,3,8,7,7,7
+HIR,3,3,10,3,4,4,3
+CIR,8,8,3,10,8,7,8
+CAM,7,7,4,8,10,9,8
+Spot,7,7,4,4,9,10,6
+Profile Mill,8,7,3,8,8,6,10

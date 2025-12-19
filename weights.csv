@@ -1,0 +1,2 @@
+﻿scenario_id,wPrimary,wSecondary,wOverlay,wLocation,wLaneMiles,wCost,wAsphaltMix,wDate,MinThreshold,Active (TRUE/FALSE)
+1.00,0.09,0.14,0.08,0.38,0.11,0.13,0.07,0.00,0.60,TRUE

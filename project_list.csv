@@ -1,0 +1,42 @@
+﻿project_id,tdot_treatment_type,primary,secondary,overlay,location,lane_miles,cost,contract_id,let_date,bundled_status
+PIN001,Mill & 411D,Milling,,411D,Polk,3.68,549296.94,CNM020,2013-02-15,Bundled
+PIN002,Mill & 411D,Milling,,411D,Polk,7.10,896227.76,CNM020,2013-02-15,Bundled
+PIN003,Mill & 85 lb/sy TLD,Milling,,85 lb/sy TLD,Dekalb,8.76,1121990.25,CNM023,2013-02-15,Unbundled
+PIN004,Chip Seal & 85 lb/sy TLD,,Chip Seal,85 lb/sy TLD,Fentress,12.28,1690789.27,CNM026,2013-02-15,Unbundled
+PIN005,Mill & 85 lb/sy TLD,Milling,,85 lb/sy TLD,Coffee,21.96,1859685.93,CNM029,2013-02-15,Bundled
+PIN006,Mill & 85 lb/sy TLD,Milling,,85 lb/sy TLD,Warren,4.51,349190.21,CNM029,2013-02-15,Bundled
+PIN007,CS & 411TLD Overlay @ 85 lb/sy,,Chip Seal,85 lb/sy TLD,Weakley,18.96,3541703.49,CNM031,2013-02-15,Bundled
+PIN008,Mill & 411D,Milling,,411D,Obion,12.40,2901127.50,CNM031,2013-02-15,Bundled
+PIN009,"Mill, CS & 411D",Milling,Chip Seal,411D,Knox,11.57,1779471.46,CNM034,2013-02-15,Unbundled
+PIN010,"Mill, CS & 411TLD",Milling,Chip Seal,411TLD,Campbell,3.46,685317.35,CNM035,2013-02-15,Unbundled
+PIN011,"Spot, CS, 85TL",Spot,Chip Seal,85 lb/sy TLD,Morgan,7.32,1064632.19,CNM036,2013-02-15,Unbundled
+PIN012,411D Overlay,,,411D,Claiborne,19.80,2915046.47,CNM037,2013-02-15,Unbundled
+PIN013,CS & 411TLD Overlay @ 85 lb/sy,,Chip Seal,85 lb/sy TLD,Gibson,2.12,514916.12,CNM038,2013-02-15,Bundled
+PIN014,Mill & 411D,Milling,,411D,Gibson,5.64,1058037.76,CNM038,2013-02-15,Bundled
+PIN015,Mill & 411D,Milling,,411D,Shelby,20.79,2640046.05,CNM040,2013-04-05,Unbundled
+PIN016,Mill & 411D,Milling,,411D,Williamson,8.50,1215329.56,CNM045,2013-02-15,Unbundled
+PIN017,Mill & 411D,Milling,,411D,Monroe,6.48,1416727.40,CNM051,2013-02-15,Unbundled
+PIN018,Mill & 411D,Milling,,411D,Shelby,10.57,1663218.52,CNM053,2013-04-05,Unbundled
+PIN019,Mill & 411D,Milling,,411D,Montgomery,22.63,1904032.65,CNM054,2013-02-15,Unbundled
+PIN020,Mill & 411D,Milling,,411D,Rutherford,17.09,1648949.12,CNM056,2013-02-15,Unbundled
+PIN021,Mill & 411D,Milling,,411D,Wilson,27.52,2035126.71,CNM081,2013-07-12,Unbundled
+PIN022,Mill & 411D,Milling,,411D,Gibson,18.13,3393316.47,CNM086,2013-04-05,Unbundled
+PIN023,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Warren,26.60,668368.87,CNM087,2013-04-05,Unbundled
+PIN024,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Cannon,8.36,265754.42,CNM088,2013-04-05,Bundled
+PIN025,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Cannon,18.22,540824.34,CNM088,2013-04-05,Bundled
+PIN026,Micro-surfacing @ 32 lbs/sy,,Micro-surfacing @ 32 lbs/sy,,Bedford,9.00,397500.16,CNM090,2013-04-05,Bundled
+PIN027,Micro-surfacing @ 32 lbs/sy,,Micro-surfacing @ 32 lbs/sy,,Marshall,12.40,458335.03,CNM090,2013-04-05,Bundled
+PIN028,Micro-surfacing @ 32 lbs/sy,,Micro-surfacing @ 32 lbs/sy,,Moore,5.72,255543.93,CNM090,2013-04-05,Bundled
+PIN029,Micro-surfacing @ 32 lbs/sy,,Micro-surfacing @ 32 lbs/sy,,Macon,11.16,605820.66,CNM091,2013-04-05,Bundled
+PIN030,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Dekalb,24.17,843282.84,CNM096,2013-04-05,Bundled
+PIN031,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Putnam,6.89,247027.51,CNM096,2013-04-05,Bundled
+PIN032,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Putnam,1.08,39473.80,CNM096,2013-04-05,Unbundled
+PIN033,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Jackson,10.14,319308.72,CNM097,2013-04-05,Bundled
+PIN034,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Jackson,20.40,557768.14,CNM097,2013-04-05,Bundled
+PIN035,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,McMinn,14.81,497136.40,CNM098,2013-04-05,Bundled
+PIN036,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,McMinn,11.26,311727.04,CNM098,2013-04-05,Bundled
+PIN037,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Polk,1.80,56810.46,CNM098,2013-04-05,Bundled
+PIN038,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Hamilton,17.52,601208.53,CNM099,2013-04-05,Unbundled
+PIN039,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Overton,19.34,633026.44,CNM100,2013-04-05,Unbundled
+PIN040,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Dekalb,10.96,358095.54,CNM101,2013-04-05,Bundled
+PIN041,Micro-surfacing @ 22 lbs/sy,,Micro-surfacing @ 22 lbs/sy,,Dekalb,6.09,185340.07,CNM101,2013-04-05,Bundled
